@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Khảo sát sinh viên</title>
+    <link rel="stylesheet" href="styles/main.css" type="text/css">
+</head>
+<body>
+<div class="container">
+    <header class="site-header">
+        <img src="resources/conmeo.jpg" alt="Con meo Logo" class="logo">
+        <h1>Form khảo sát sinh viên</h1>
+    </header>
+
+    <!-- action trỏ tới url-pattern "/survey" đã khai báo bằng @WebServlet -->
+    <form action="survey" method="post">
+        <label for="name">Họ và tên:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="age">Tuổi:</label>
+        <input type="number" id="age" name="age" required>
+
+        <label for="major">Ngành học:</label>
+        <input type="text" id="major" name="major" required>
+
+        <label for="message">Góp ý / Cảm nhận:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <fieldset>
+            <legend>Bạn nghĩ gì về chúng tôi?</legend>
+            <div class="radio-group">
+                <label><input type="radio" name="hearAbout" value="Đẹp trai" required>Đẹp trai</label>
+                <label><input type="radio" name="hearAbout" value="Tài giỏi">Tài giỏi</label>
+                <label><input type="radio" name="hearAbout" value="Tôn trọng cổ điển">Tôn trọng cổ điển</label>
+                <label><input type="radio" name="hearAbout" value="Thứ khác bao gồm cả 3 lựa chọn trên :>">Thứ khác bao gồm cả 3 lựa chọn trên :></label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Bạn có vấn đề gì khúc mắc với chúng tôi không?</legend>
+            <div class="radio-group">
+                <label><input type="radio" name="receiveAnnouncements" value="Yes" required>Có</label>
+                <label><input type="radio" name="receiveAnnouncements" value="No">Không</label>
+            </div>
+        </fieldset>
+
+        <button type="submit">Gửi khảo sát</button>
+    </form>
+</div>
+</body>
+</html>
